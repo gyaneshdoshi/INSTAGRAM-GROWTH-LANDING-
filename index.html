@@ -370,42 +370,26 @@
         </div>
     </section>
 
-    <!-- Payment Instructions Modal -->
-    <div class="modal" id="paymentModal">
-        <div class="modal-content">
-            <span class="close" onclick="closePaymentModal()">&times;</span>
-            <h3>💳 Complete Your Payment</h3>
-            <div class="payment-instructions">
-                <div class="payment-step">
-                    <h4>Step 1: Choose Your Payment Method</h4>
-                    <div class="payment-options">
-                        <button class="payment-option" onclick="selectPayment('upi')">📱 UPI (Recommended)</button>
-                        <button class="payment-option" onclick="selectPayment('card')">💳 Credit/Debit Card</button>
-                        <button class="payment-option" onclick="selectPayment('netbanking')">🏦 Net Banking</button>
-                    </div>
-                </div>
+   <!-- Payment Instructions Modal -->
+<div class="modal" id="paymentModal">
+    <div class="modal-content">
+        <span class="close" onclick="closePaymentModal()">&times;</span>
+        <h3>📱 Pay via UPI (GPay/Paytm/PhonePe)</h3>
+        <img src="upi-qr.png" alt="UPI QR Code" style="width:200px;display:block;margin:0 auto 1em auto;border-radius:12px;"/>
+        <p>UPI ID: <strong>gyaneshdoshi@okhdfcbank</strong></p>
+        <p>Amount: <strong>₹199</strong></p>
+        <p>Scan the QR code above or use the UPI ID in your app to pay.</p>
+        <p class="note"><b>After payment, WhatsApp your screenshot to <a href="https://wa.me/9790713880" target="_blank">+91-9790713880</a> for instant access.</b></p>
+    </div>
+</div>
                 
                 <div class="payment-step" id="upiStep" style="display:none;">
                     <h4>Pay via UPI</h4>
-                    <p>Scan QR code or use UPI ID: <strong>instagramkit@paytm</strong></p>
+                    <p>Scan QR code or use UPI ID: <strong>gyaneshdoshi@okhdfcbank</strong></p>
                     <p>Amount: <strong>₹199</strong></p>
-                    <p class="note">After payment, WhatsApp screenshot to +91-9876543210 for instant access</p>
+                    <p class="note">After payment, WhatsApp screenshot to +91-9790713880 for instant access</p>
                 </div>
-                
-                <div class="payment-step" id="cardStep" style="display:none;">
-                    <h4>Card Payment</h4>
-                    <p>Redirecting to secure payment gateway...</p>
-                    <p class="note">You'll receive download links via email immediately after payment</p>
-                </div>
-                
-                <div class="payment-step" id="netbankingStep" style="display:none;">
-                    <h4>Net Banking</h4>
-                    <p>Redirecting to your bank's secure portal...</p>
-                    <p class="note">Access details will be sent to your registered email</p>
-                </div>
-            </div>
-        </div>
-    </div>
+            
 
     <script src="app.js"></script>
 </body>
